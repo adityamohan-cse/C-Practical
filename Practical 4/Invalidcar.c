@@ -1,0 +1,1 @@
+char c = 'ab'; // more than one character in character constant
